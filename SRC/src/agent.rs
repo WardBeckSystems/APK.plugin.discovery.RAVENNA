@@ -721,8 +721,8 @@ struct RavennaHost {
     /// Every address its sessions were announced from. A set, not the last
     /// one: a dual-homed (or, on the bench, docker-bridged) interface announces
     /// on each, and "the last one heard" made the identity's `notes` flip
-    /// between them on every sweep — measured 2026-10-25, the NetBox sync
-    /// PATCHed `ravenna:APK-Shop.local` run after run for it.
+    /// between them on every sweep — measured 2026-10-25 on
+    /// `ravenna:APK-Shop.local`, rewritten run after run for it.
     addresses: BTreeSet<String>,
     /// Sanitised session name → the stream's details, for every session this
     /// host currently announces. The host is retracted when this empties — see
